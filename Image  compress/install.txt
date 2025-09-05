@@ -1,0 +1,9 @@
+install the libraries 
+pip install flask pillow werkzeug
+
+
+you uploaded the image it is in uploaded file 
+
+
+and Compressed file is there the Compresses file 
+
